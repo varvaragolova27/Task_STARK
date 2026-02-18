@@ -1,0 +1,29 @@
+.job-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.job-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 24px;
+}
+
+.job-meta {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 32px;
+}
+
+.matches-title {
+  margin-bottom: 16px;
+}
+
+.candidates-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}

@@ -1,0 +1,30 @@
+.matches-page {
+  display: flex;
+  gap: 24px;
+
+  height: calc(100vh - 80px);
+  overflow: hidden;
+}
+
+.column {
+  flex: 1;
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.jobs-column {
+  overflow-y: auto;
+}
+
+.candidates-column {
+  overflow-y: auto;
+}
+
+.empty-column {
+  overflow: hidden;
+}
