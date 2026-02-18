@@ -51,6 +51,7 @@ Die folgende Grafik zeigt die Aufteilung der Seite in einzelne Komponenten:
 ## Projekt lokal starten
 
 npm install
+
 npm run dev
 
 
